@@ -35,3 +35,7 @@ It manages the `wasm-bindgen` and `wasm-opt` toolchains automatically.
 
 ## Shaders
 The project uses WGSL shaders which are compiled at runtime by `wgpu`.
+
+---
+
+Created using AI coding agents.
